@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Trabajo_grupal</string>
+    <string name="imgLeft">Left_Arrow</string>
+    <string name="imgLogo">Logo</string>
+    <string name="tvTittle">Sign Up</string>
+    <string name="edtName">Full Name</string>
+    <string name="edtPhone">Phone Number</string>
+    <string name="edtMail">Email</string>
+    <string name="edtPassword">Password</string>
+    <string name="checkbox">By continuing you accept our <u>Privacy Policy</u> and <u>Term of Use</u></string>
+    <string name="btnNext">Next</string>
+    <string name="tvHave">Already have an account? <font color="#C82A54">Log in</font></string>
+    <string name="imgLogo1">Logo</string>
+    <string name="tvTitulo">Welcome Back</string>
+    <string name="edtEmail1">Email</string>
+    <string name="edtPassword1">Password</string>
+    <string name="tvForgot"><u>Forgot password?</u></string>
+    <string name="btnLogin">Login</string>
+    <string name="tvOr">Or</string>
+    <string name="tvRegister">"Don't have an account yet? <font color="#C82A54">Register</font>"</string>
+    <string name="tvVerification">Verification</string>
+    <string name="imgVeri">Verification</string>
+    <string name="edtEmail2">Enter your email</string>
+    <string name="btnSend">Send</string>
+    <string name="tvReset">Reset Password</string>
+    <string name="imgReset">Reset Password</string>
+    <string name="edtPassword2">Password</string>
+    <string name="edtPassword3">Confirm Password</string>
+    <string name="btnContinue">Continue</string>
+    <string name="ya_tienes_una_cuenta_inicia_sesi_n">Ya tienes una cuenta?. Inicia sesión</string>
+    <string name="nombre_y_aplellidos">Nombre y Aplellidos</string>
+    <string name="n_mero_de_celular">Número de Celular</string>
+    <string name="correo_electr_nico">Correo Electrónico</string>
+    <string name="contrase_a">Contraseña</string>
+    <string name="al_continuar_aceptas_nuestras_pol_ticas_de_privacidad_y_t_rminos_de_uso">Al continuar, aceptas nuestras Políticas de Privacidad y Términos de Uso.</string>
+</resources>
